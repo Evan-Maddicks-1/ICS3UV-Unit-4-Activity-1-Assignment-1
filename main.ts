@@ -12,13 +12,13 @@ let total: number = 0;
 
 //Process marks using a for loop
 for (let i = 1; i <= numMarks; i++) {
-  let markString: string | null = prompt(`Enter mark ${i}:`);
-  let mark: number = Number(markString);
+  const markString: string | null = prompt(`Enter mark ${i}:`);
+  const mark: number = Number(markString);
   total += mark;
 }
 
 //Calculate the average
-let average: number = total / numMarks;
+const average: number = total / numMarks;
 
 //Display output
 console.log(`You have entered ${numMarks} marks. The student's average is ${average.toFixed(0)}%.`);
